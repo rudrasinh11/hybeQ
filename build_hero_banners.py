@@ -3,6 +3,8 @@ import math
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+import utils.transport
+import utils.session
 # Canvas dimensions (exact 2x retina of 1410 x 521)
 W, H = 2820, 1042
 
